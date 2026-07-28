@@ -16,8 +16,3 @@ I'm a freelance full stack developer who enjoys turning ideas into working, real
 - **Database:** MongoDB, MySQL
 - **Tools:** Git, GitHub, VS Code
 
-### 📫 Let's connect
-- 💼 LinkedIn: [tehreem-mushtaq](https://www.linkedin.com/in/tehreem-mushtaq-5869a93a5)
-
----
-⭐️ Open to freelance opportunities — feel free to reach out!
